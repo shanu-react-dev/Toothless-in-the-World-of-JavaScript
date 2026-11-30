@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <label for="fullName">Enter Full Name</label>
+      <input
+        type="text"
+        placeholder="Enter Name"
+        id="fullName"
+        name="fullName"
+      />
+
+      <br />
+      <br />
+      <label for="contact">Contact:</label>
+      <input
+        type="tel"
+        placeholder="+91 0987654321"
+        id="contact"
+        name="contact"
+      />
+
+      <br /><br />
+      <label for="">Gender:</label>
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Female</label>
+      <input type="radio" id="male" name="gender" value="male" />
+      <label for="male">Male</label>
+      <input type="radio" id="others" name="gender" value="others" />
+      <label for="others">Others</label>
+
+      <br /><br />
+      <label for="">Skills</label>
+      <input type="checkbox" name="skills" id="java" value="java" />
+      <label for="java">Java</label>
+      <input type="checkbox" name="skills" id="javaScript" value="javaScript" />
+      <label for="javaScript">JavaScript</label>
+      <input type="checkbox" name="skills" id="ruby" value="RubyOnRails" />
+      <label for="ruby">Ruby On Rails</label>
+      <input type="checkbox" name="skills" id="assembly" value="assembly" />
+      <label for="assembly">Assembly</label>
+      <input type="checkbox" name="skills" id="dotNet" value="dotNet" />
+      <label for="dotNet">Dot Net</label>
+
+      <br /><br />
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" placeholder="Enter email" />
+
+      <br /><br />
+      <label for="instaUrl">Insta Profile URL</label>
+      <input
+        type="url"
+        name="instaUrl"
+        id="instaUrl"
+        placeholder="https://example.com"
+      />
+
+      <br /><br />
+      <label for="dob">Select DOB</label>
+      <input
+        type="date"
+        name="dob"
+        id="dob"
+        min="2000-01-01"
+        max="2005-01-01"
+      />
+
+      <br /><br />
+      <label for="img">Upload your image</label>
+      <input type="file" id="img" accept=".jpeg, .pdf" />
+
+      <br /><br />
+      <label for="vol">select volume</label>
+      <input type="range" value="0" step="20" />
+
+      <br /><br />
+      <label for="color">Select your fvrt color</label>
+      <input type="color" name="" id="" />
+
+      <br /><br />
+      <label for="">Select date and tiem</label>
+      <input type="datetime-local" name="" id="" />
+
+      <br /><br />
+      <input type="reset" value="Reset Button" />
+      <input type="button" value="Dabba Button" />
+      <input type="submit" value="Submit Button" />
+
+      <br /><br />
+      <label for="country">Select your country:</label>
+      <select name="country" id="country">
+        <option value="india">India</option>
+        <option value="russia">Russia</option>
+        <option value="japan">Japan</option>
+        <option value="phillipines">Phillipines</option>
+        <option value="new-zealand">New-Zealand</option>
+        <option value="greenland">Greenland</option>
+        <option value="mississippi">Mississippi</option>
+      </select>
+
+      <label for="">Select City</label>
+      <input type="text" list="cities" />
+      <datalist id="cities">
+        <option value="Gurgaon"></option>
+        <option value="Mumbai"></option>
+        <option value="Delhi"></option>
+        <option value="Chennai"></option>
+      </datalist>
+
+      <fieldset>
+        <legend>Address</legend>
+        <label for="">House Number:</label>
+        <input type="number" name="" id="" />
+
+        <label for="">Street Name</label>
+        <input type="text" />
+      </fieldset>
+
+      <label for="">Write queries or feedback:</label>
+      <textarea name="" id="" cols="30" rows="5"></textarea>
+
+      <button>Submit Data</button>
+    </form>
+  </body>
+</html>

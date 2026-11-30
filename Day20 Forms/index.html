@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Form</h1>
+
+    <form action="">
+      <label for="fullName">Enter Full Name: </label>
+      <input
+        type="text"
+        placeholder="Enter your full Name"
+        id="fullName"
+        name="fullName"
+        required
+        minlength="3"
+        maxlength="20"
+        autocomplete="off"
+      />
+
+      <br /><br />
+      <label for="password">Password: </label>
+      <input
+        type="password"
+        placeholder="Enter your password"
+        id="password"
+        name="password"
+        required
+        pattern="[A-Za-z0-9!@#$%^&*]{8,20}"
+      />
+
+      <br /><br />
+      <label for="age">Enter age:</label>
+      <input
+        type="number"
+        placeholder="Enter age"
+        id="age"
+        name="age"
+        required
+        min="18"
+        max="70"
+      />
+
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
