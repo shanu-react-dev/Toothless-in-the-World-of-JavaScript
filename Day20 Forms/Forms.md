@@ -19,3 +19,42 @@ _It creates one input field where user can type or select something. It comes up
 4. **id:** This attribute helps to link the input with label.
 
 5. **value:** This attribute helps to add the default value for the specified input.
+
+## Validations in HTML
+
+_In HTML form Inputs needs to be validated for precise data. There are several attributes by which we can validate the input fields._
+
+1. **required:** This attribute helps to make the fields mandatory to fill.
+
+2. **minlength:** This attribute helps to set the minimum length of the values should be inside a text field.
+
+3. **maxlength:** This attribute sets the maximum number of characters allowed inside a text field.
+
+4. **min:** This attribute sets the minimum value for a numerical data such as input type number or date.
+
+5. **accept:** This attribute helps to get the expected file from a user. It is used inside input type file.
+
+6. **autocomplete:** This attribute helps to prevent or allow the auto fill inside form inputs.
+
+7. **checked:** This attribute allows us to set the radio or checkbox options to be selected by default.
+
+8. **readonly:** This attribute helps to make the input field as readonly so a user can't type inside the specified input.
+
+9. **disabled:** This attribute helps to make the input or any button as disabled. So a user can't interact with the specified input.
+
+10. **step:** This attribute helps to set the steps in input type range in how many steps should it complete.
+
+11. **cols and rows:** These are the attributes used to show the number of columns and rows inside textarea.
+
+12. **pattern:** This attribute helps to get the desired data from the users such as password should contain at least one Capital case, lower case, and number.
+13. **value:** This attribute helps to set the default value for an input. It is necessary to use where users are not allowed to type. They need to select such as `radio` `checkbox` etc.
+
+## Tags used inside forms
+
+1. **label:** It is used to give a label to the input field.
+
+2. **Fieldset and legend:** These tags are used to show a specific part where we can group multiple input elements using fieldset and we can give the title or heading to the grouped elements using legend tag.
+
+3. **select and option:** These tags are used to create dropdown where we can select any options.
+
+4. **datalist:** This tag helps to create a dropdown along with the input where user can type and filter the options and can select the desired options

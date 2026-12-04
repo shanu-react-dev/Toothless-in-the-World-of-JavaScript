@@ -1,0 +1,61 @@
+button {
+  background-color: lightblue;
+  color: navy;
+}
+
+button:hover {
+  background-color: navy;
+  color: lightblue;
+}
+
+h1:hover {
+  background-color: pink;
+}
+
+/* Attribute Selectors */
+[type] {
+  background-color: lightblue;
+  color: blueviolet;
+}
+
+[type="password"] {
+  color: red;
+}
+
+/*Pseudo Element selectors*/
+[type="password"]::placeholder {
+  color: cornflowerblue;
+}
+
+[type="text"]:active {
+  color: green;
+}
+[type="text"]:focus {
+  background-color: lightgreen;
+}
+
+li {
+  color: lightseagreen;
+}
+li:first-child {
+  color: lightcoral;
+}
+
+li:last-child {
+  color: blueviolet;
+}
+
+li:nth-child(3) {
+  background-color: cadetblue;
+  color: pink;
+}
+
+li:nth-child(odd) {
+  background-color: blue;
+  color: #ff0000;
+}
+
+li:nth-child(even) {
+  background-color: aqua;
+  color: chocolate;
+}
